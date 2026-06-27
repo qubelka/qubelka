@@ -16,7 +16,7 @@ I build data-driven solutions ranging from gene ontology graphs and physiologica
 - **Tools & Platforms:** Jupyter, Git, SLURM (HPC)
 
 ### 📬 Connect with Me
-- 📧 [Alumni email](ekaterina.khlebova@alumni.helsinki.fi)
+- 📧 Alumni email: ekaterina.khlebova[at]alumni.helsinki.fi
 
 ---
 *Feel free to explore my repositories below!*
